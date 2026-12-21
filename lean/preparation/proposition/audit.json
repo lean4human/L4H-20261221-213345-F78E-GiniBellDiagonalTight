@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At equal weights the partial-transpose norm is one and the realignment norm is one half. At weights three quarters, one eighth, one eighth and zero, the two norms are both three halves.",
+      "clause": "giniBellDiagonalTight",
+      "conclusion": "The conjunction gives the concurrence, both stated norm relations, the exact Gini value and saturation. The separately stated partial-transpose spectrum is absent from this conjunction.",
+      "definitions": "The four Bell branches have the normalized plus or minus sign patterns in Equation 40. The density is their projector mixture and the concurrence uses pure branch determinant cost.",
+      "dependencies": "The concurrence formula comes from the Bell eigenbasis and the spin flip. Theorem 2 transfers the concurrence to the Gini value, and the two trace norms yield the same value in Equation 38.",
+      "hypotheses": "The hypotheses impose exactly the simplex constraints, which make the Bell projector combination a density matrix and put the maximum probability between one quarter and one.",
+      "nonvacuity": "The uniform distribution, an equal two-projector mixture at the separability boundary and a single Bell projector all meet the normalization hypotheses.",
+      "quantifiers": "Every quadruple of Bell probabilities with nonnegative entries and sum one is included in both the entangled and separable cases.",
+      "scope_and_credit": "Example 4 of Yang, Xu, Fei and Luo derives the saturation in both regimes. The quoted norm conclusions are within the scope of the located example.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "01ddf453796b6a82c654e9274eb3f16dc192b35dd7731543d319cd70946dd5b9",
+  "repository": "lean4human/L4H-20261221-213345-F78E-GiniBellDiagonalTight",
+  "reviewer_operation": "site-review-4uT1t0UEJ_ImYpQCq0WWS5riC1fkLs6RbKfzUyaMyD8",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Every quadruple of Bell probabilities with nonnegative entries and sum one is included in both the entangled and separable cases. The four Bell branches have the normalized plus or minus sign patterns in Equation 40. The density is their projector mixture and the concurrence uses pure branch determinant cost. The hypotheses impose exactly the simplex constraints, which make the Bell projector combination a density matrix and put the maximum probability between one quarter and one. The conjunction gives the concurrence, both stated norm relations, the exact Gini value and saturation. The separately stated partial-transpose spectrum is absent from this conjunction. At equal weights the partial-transpose norm is one and the realignment norm is one half. At weights three quarters, one eighth, one eighth and zero, the two norms are both three halves.",
+  "source_digest": "fda9628e3293148f9a4ac5e1d098c2b08e6a4b9a7039fd74cc8e84c3f1f253e2",
+  "target_id": "proposition"
+}
