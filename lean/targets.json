@@ -12,21 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "ba4febab6c77ba1da73b58668bfa208a69fce835b164559e91975e809ab4867d",
-      "source": {
-        "revision": "88b31df2938024b4c83acabd302209ad946625b1",
-        "path": "README.md",
-        "sha256": "fda9628e3293148f9a4ac5e1d098c2b08e6a4b9a7039fd74cc8e84c3f1f253e2",
-        "authors": [
-          "Xue Yang",
-          "Yun-Tong Xu",
-          "Shao-Ming Fei",
-          "Ming-Xing Luo"
-        ],
-        "locator": "Page 7, Section III, Example 4, Equations 40–43 and separable regime",
-        "prior_credit": "Yang, Xu, Fei and Luo state and establish the displayed result in the fixed paper. The corresponding finite Lean target preserves its hypotheses and formula."
-      },
       "reading": {
         "en": {
           "statement": "For all normalized Bell-diagonal probability quadruples, write $p_{\\max}=\\max_i p_i$ and $c=\\max(0,2p_{\\max}-1)$. The concurrence is $c$, the partial-transpose trace norm is $1+c$, and the realignment norm is $2p_{\\max}$ in the entangled region and at most one in the separable region. The Gini convex roof equals $1-\\sqrt{1-c^2}$ and saturates the trace-norm lower bound.",
@@ -38,7 +23,46 @@
           "title": "Bell 对角态的 Gini-Uniformity 精确下界",
           "value": "按照原文给出有限维数学模型，并保存完整定义和证明范围。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The threshold pmax equals one half is included in the separable regime. Zero weights, uniform weights and each pure Bell vertex are included.",
+        "correspondence": {
+          "conclusion": "For all normalized Bell-diagonal probability quadruples, write $p_{\\max}=\\max_i p_i$ and $c=\\max(0,2p_{\\max}-1)$. The concurrence is $c$, the partial-transpose trace norm is $1+c$, and the realignment norm is $2p_{\\max}$ in the entangled region and at most one in the separable region. The Gini convex roof equals $1-\\sqrt{1-c^2}$ and saturates the trace-norm lower bound.",
+          "correspondence": "The target includes every Bell probability quadruple, both concurrence and norm regimes, and the attained mixed-state equality stated in the example.",
+          "definitions": "The four Bell vectors are normalized coefficient matrices with the two possible relative signs on the diagonal and off-diagonal supports. Their density matrices are mixed by arbitrary nonnegative probabilities summing to one. Concurrence and Gini are both defined by their finite convex roofs.",
+          "hypotheses": "The four Bell vectors are normalized coefficient matrices with the two possible relative signs on the diagonal and off-diagonal supports. Their density matrices are mixed by arbitrary nonnegative probabilities summing to one. Concurrence and Gini are both defined by their finite convex roofs.",
+          "reviewer": "site-review-4uT1t0UEJ_ImYpQCq0WWS5riC1fkLs6RbKfzUyaMyD8",
+          "scope": "Page 7, Section III, Example 4, Equations 40–43 and separable regime",
+          "source_statement": "For all normalized Bell-diagonal probability quadruples, write $p_{\\max}=\\max_i p_i$ and $c=\\max(0,2p_{\\max}-1)$. The concurrence is $c$, the partial-transpose trace norm is $1+c$, and the realignment norm is $2p_{\\max}$ in the entangled region and at most one in the separable region. The Gini convex roof equals $1-\\sqrt{1-c^2}$ and saturates the trace-norm lower bound."
+        },
+        "dependencies": "Mathlib finite matrices, real square roots, finite sums and the spectrum of Hermitian matrices as applicable.",
+        "domains": "The four Bell vectors are normalized coefficient matrices with the two possible relative signs on the diagonal and off-diagonal supports. Their density matrices are mixed by arbitrary nonnegative probabilities summing to one. Concurrence and Gini are both defined by their finite convex roofs.",
+        "evidence": {
+          "audit_sha256": "9661445982bcd2e0dc4528315e421fc30e4df7c4a5e41d529a7ced32191e78cd",
+          "owner_pull_request": 1,
+          "proposal_sha256": "01ddf453796b6a82c654e9274eb3f16dc192b35dd7731543d319cd70946dd5b9"
+        },
+        "nonvacuity": "A normalized computational product state supplies an admissible branch; ordinary pure-state decompositions provide valid density matrices.",
+        "preparer": "site-publication-88b31df2938024b4c83acabd302209ad946625b1",
+        "reviewer": "site-review-4uT1t0UEJ_ImYpQCq0WWS5riC1fkLs6RbKfzUyaMyD8",
+        "source_sha256": "fda9628e3293148f9a4ac5e1d098c2b08e6a4b9a7039fd74cc8e84c3f1f253e2",
+        "target_digest": "ba4febab6c77ba1da73b58668bfa208a69fce835b164559e91975e809ab4867d"
+      },
+      "source": {
+        "authors": [
+          "Xue Yang",
+          "Yun-Tong Xu",
+          "Shao-Ming Fei",
+          "Ming-Xing Luo"
+        ],
+        "locator": "Page 7, Section III, Example 4, Equations 40–43 and separable regime",
+        "path": "README.md",
+        "prior_credit": "Yang, Xu, Fei and Luo state and establish the displayed result in the fixed paper. The corresponding finite Lean target preserves its hypotheses and formula.",
+        "revision": "88b31df2938024b4c83acabd302209ad946625b1",
+        "sha256": "fda9628e3293148f9a4ac5e1d098c2b08e6a4b9a7039fd74cc8e84c3f1f253e2"
+      },
+      "state": "ready",
+      "target_digest": "ba4febab6c77ba1da73b58668bfa208a69fce835b164559e91975e809ab4867d"
     }
   }
 }
