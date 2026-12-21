@@ -9,5 +9,36 @@
   "harness_revision": "1380b21ebd6fb5b4bdfead5e585487f932178f23",
   "repository": "lean4human/L4H-20261221-213345-F78E-GiniBellDiagonalTight",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "ba4febab6c77ba1da73b58668bfa208a69fce835b164559e91975e809ab4867d",
+      "source": {
+        "revision": "88b31df2938024b4c83acabd302209ad946625b1",
+        "path": "README.md",
+        "sha256": "fda9628e3293148f9a4ac5e1d098c2b08e6a4b9a7039fd74cc8e84c3f1f253e2",
+        "authors": [
+          "Xue Yang",
+          "Yun-Tong Xu",
+          "Shao-Ming Fei",
+          "Ming-Xing Luo"
+        ],
+        "locator": "Page 7, Section III, Example 4, Equations 40–43 and separable regime",
+        "prior_credit": "Yang, Xu, Fei and Luo state and establish the displayed result in the fixed paper. The corresponding finite Lean target preserves its hypotheses and formula."
+      },
+      "reading": {
+        "en": {
+          "statement": "For all normalized Bell-diagonal probability quadruples, write $p_{\\max}=\\max_i p_i$ and $c=\\max(0,2p_{\\max}-1)$. The concurrence is $c$, the partial-transpose trace norm is $1+c$, and the realignment norm is $2p_{\\max}$ in the entangled region and at most one in the separable region. The Gini convex roof equals $1-\\sqrt{1-c^2}$ and saturates the trace-norm lower bound.",
+          "title": "Exact Gini-Uniformity bound for Bell-diagonal states",
+          "value": "The target includes every Bell probability quadruple, both concurrence and norm regimes, and the attained mixed-state equality stated in the example."
+        },
+        "zh": {
+          "statement": "对任意归一化 Bell 对角概率四元组，令 $p_{\\max}=\\max_i p_i$、$c=\\max(0,2p_{\\max}-1)$。并发度为 $c$，偏转置迹范数为 $1+c$，重排范数在纠缠区为 $2p_{\\max}$、在可分区不超过一。Gini 凸顶等于 $1-\\sqrt{1-c^2}$ 并达到迹范数下界。",
+          "title": "Bell 对角态的 Gini-Uniformity 精确下界",
+          "value": "按照原文给出有限维数学模型，并保存完整定义和证明范围。"
+        }
+      }
+    }
+  }
 }
